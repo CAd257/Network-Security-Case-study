@@ -1,0 +1,14 @@
+{
+    "requests": {
+        "age_days": 3000
+    },
+    "pandas": {
+        "age_days": 2500
+    },
+    "sys-lapse": {
+        "age_days": 420
+    },
+    "ultra-new-package": {
+        "age_days": 15
+    }
+}

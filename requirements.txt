@@ -1,0 +1,5 @@
+# requirements.txt
+requests
+pandas
+sys-lapse
+ultra-new-package
